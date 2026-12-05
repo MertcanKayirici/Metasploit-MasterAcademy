@@ -84,7 +84,7 @@ Whether you are beginning your Metasploit journey or expanding your offensive se
 ## 🤖 AI Learning Assistant
 
 <p align="center">
-  <img src="Assets/Screenshots/01-metasploit-master-academy.png" alt="Metasploit Master Academy AI Assistant" width="650">
+  <img src="Assets/Screenshots/01-ai-assistant-overview.png" alt="Metasploit Master Academy AI Assistant" width="650">
 </p>
 
 <p align="center">
@@ -92,7 +92,7 @@ Whether you are beginning your Metasploit journey or expanding your offensive se
 </p>
 
 <p align="center">
-  <a href="YOUR_METASPLOIT_MASTER_ACADEMY_ASSISTANT_LINK">
+  <a href="https://chatgpt.com/plugins/plugins_6b1454941b0c8191946b0643c870c9d0?utm_source=chatgpt.com">
     <img src="https://img.shields.io/badge/Launch-AI%20Learning%20Assistant-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="Launch Metasploit Master Academy">
   </a>
 </p>
