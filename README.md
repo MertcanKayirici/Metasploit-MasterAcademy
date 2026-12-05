@@ -123,33 +123,30 @@ Explore the learning materials, practical exercises, and assessment resources in
 <table>
   <tr>
     <td align="center" width="50%">
-      <strong>Metasploit Cheat Sheet</strong><br><br>
-      <img src="Assets/Screenshots/02-metasploit-cheat-sheet.png" width="100%" alt="Metasploit Cheat Sheet">
-    </td>
-    <td align="center" width="50%">
-      <strong>Course Overview</strong><br><br>
-      <img src="Assets/Screenshots/03-course-overview.png" width="100%" alt="Metasploit Course Overview">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <strong>Practical Labs</strong><br><br>
-      <img src="Assets/Screenshots/04-labs-overview.png" width="100%" alt="Metasploit Labs">
-    </td>
-    <td align="center" width="50%">
-      <strong>Knowledge Quizzes</strong><br><br>
-      <img src="Assets/Screenshots/05-quizzes-overview.png" width="100%" alt="Metasploit Quizzes">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <strong>Answer Key & Explanations</strong><br><br>
-      <img src="Assets/Screenshots/06-quiz-answer-key.png" width="100%" alt="Metasploit Quiz Answer Key">
-    </td>
-    <td align="center" width="50%">
       <strong>AI Learning Assistant</strong><br><br>
-      <img src="Assets/Screenshots/07-ai-learning-assistant.png" width="100%" alt="Metasploit AI Learning Assistant">
+      <img src="Assets/Screenshots/01-ai-assistant-overview.png" width="100%" alt="AI Learning Assistant Overview">
     </td>
+    <td align="center" width="50%">
+      <strong>AI Command Analysis</strong><br><br>
+      <img src="Assets/Screenshots/02-ai-command-analysis.png" width="100%" alt="AI Command Analysis">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Metasploit Cheat Sheet</strong><br><br>
+      <img src="Assets/Screenshots/03-metasploit-cheat-sheet.png" width="100%" alt="Metasploit Cheat Sheet">
+    </td>
+    <td align="center" width="50%">
+      <strong>Quiz Knowledge Check</strong><br><br>
+      <img src="Assets/Screenshots/04-quiz-knowledge-check.png" width="100%" alt="Quiz Knowledge Check">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Quiz Answer Key</strong><br><br>
+      <img src="Assets/Screenshots/05-quiz-answer-key.png" width="100%" alt="Quiz Answer Key">
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
